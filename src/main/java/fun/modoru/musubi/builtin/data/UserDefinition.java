@@ -45,7 +45,8 @@ public final class UserDefinition {
             welcomeMessageEnabled = define(Codecs.BOOLEAN, true),
             personalMentionsEnabled = define(Codecs.BOOLEAN, true),
             globalChatEnabled = define(Codecs.BOOLEAN, true),
-            receiveGroupInvitations = define(Codecs.BOOLEAN, true);
+            receiveGroupInvitations = define(Codecs.BOOLEAN, true),
+            collectStatistics = define(Codecs.BOOLEAN, true); // evil server
     public static final UserProperty<ChatChannel> preferredChatChannel = define(ChatChannel.CODEC, ChatChannel.LOCAL);
     public static final UserProperty<Theme> theme = define(Theme.CODEC, Theme.DEFAULT); // themes are coming to modoru :)
 
